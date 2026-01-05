@@ -1,0 +1,32 @@
+[
+  {
+    "id": 12345,
+    "name": "doggie",
+    "status": "available",
+    "expectedStatus": 200,
+    "expectedName": "doggie",
+    "expectedResponseStatus": "available",
+    "searchStatus": "available",
+    "updateStatus": "sold"
+  },
+  {
+    "id": 67890,
+    "name": "Max", 
+    "status": "sold",
+    "expectedStatus": 200,
+    "expectedName": "Max",
+    "expectedResponseStatus": "sold",
+    "searchStatus": "sold",
+    "updateStatus": "pending"
+  },
+  {
+    "id": 11111,
+    "name": "Buddy",
+    "status": "pending",
+    "expectedStatus": 200,
+    "expectedName": "Buddy",
+    "expectedResponseStatus": "pending",
+    "searchStatus": "pending",
+    "updateStatus": "available"
+  }
+]
